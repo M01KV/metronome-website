@@ -1,0 +1,165 @@
+:root {
+    --bg-color: #121821;
+    --card-bg: #1c2532;
+    --input-bg: #151c26;
+    --accent-green: #00ff88;
+    --accent-red: #ff4d5d;
+    --text-main: #ffffff;
+    --text-dim: #6b7a8d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.metronome-card {
+    background: var(--card-bg);
+    width: 380px;
+    padding: 40px;
+    border-radius: 40px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.visual-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    min-height: 20px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    background: #3d4b5f;
+    border-radius: 50%;
+    transition: 0.1s;
+}
+
+.dot.active {
+    background: var(--accent-green);
+    box-shadow: 0 0 15px var(--accent-green);
+    transform: scale(1.2);
+}
+
+.bpm-display span {
+    font-size: 96px;
+    font-weight: 800;
+    color: var(--accent-green);
+    line-height: 1;
+    display: block;
+}
+
+.bpm-display label {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--text-dim);
+    margin-top: 8px;
+}
+
+.slider {
+    width: 100%;
+    margin: 40px 0;
+    -webkit-appearance: none;
+    background: #2d3848;
+    height: 6px;
+    border-radius: 3px;
+    outline: none;
+}
+
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 24px;
+    height: 24px;
+    background: var(--accent-green);
+    border-radius: 50%;
+    cursor: pointer;
+    border: 4px solid var(--card-bg);
+}
+
+.time-signature-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.control-group { flex: 1; }
+
+.control-group label, .subdivision-container label {
+    font-size: 10px;
+    color: var(--text-dim);
+    margin-bottom: 10px;
+    display: block;
+    letter-spacing: 1px;
+}
+
+input[type="number"], select, input[type="text"] {
+    background: var(--input-bg);
+    border: 2px solid transparent;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    outline: none;
+    transition: 0.3s;
+}
+
+input.invalid-input {
+    border: 2px solid var(--accent-red);
+}
+
+.separator { font-size: 20px; color: #3d4b5f; margin-top: 20px; }
+
+.coming-soon-note {
+    font-size: 10px;
+    color: #4a5d75;
+    margin: 10px 0 25px 0;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+.subdivision-container { margin-bottom: 35px; }
+
+.subdivision-tip {
+    font-size: 10px;
+    color: #4a5d75;
+    margin: 10px 0 25px 0;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+.btn-main {
+    width: 100%;
+    padding: 22px;
+    border-radius: 20px;
+    border: none;
+    background: var(--accent-green);
+    color: #121821;
+    font-size: 18px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-main.playing {
+    background: var(--accent-red);
+    color: white;
+}

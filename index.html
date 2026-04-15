@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Metronome</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="metronome-card">
+            <div class="visual-container" id="visual-dots"></div>
+
+            <div class="bpm-display">
+                <span id="bpm-value">120</span>
+                <label>BPM</label>
+            </div>
+
+            <input type="range" id="bpm-slider" min="30" max="400" value="120" class="slider">
+
+            <div class="time-signature-row">
+                <div class="control-group">
+                    <label>BEATS</label>
+                    <input type="number" id="numerador" value="4" min="1" max="32">
+                </div>
+                <span class="separator">/</span>
+                <div class="control-group">
+                    <label>DIVISION</label>
+                    <select id="denominador">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="4" selected>4</option>
+                        <option value="8">8</option>
+                        <option value="16">16</option>
+                        <option value="32">32</option>
+                    </select>
+                </div>
+            </div>
+
+            <p class="coming-soon-note">Sheet music coming soon. Divisions are currently for aesthetic purposes only.</p>
+
+            <div class="subdivision-container">
+                <label id="sub-label">SUBDIVISIONS</label>
+                <input type="text" id="subdivision" placeholder="ex: 2,2 (4/4) or 2,3,2 (7/8)" inputmode="decimal">
+                <p class="subdivision-tip">Accents pulse normally for shorter sums. Red warning appears if the sum exceeds the beat count.</p>
+            </div>
+
+            <button id="start-stop" class="btn-main">START</button>
+        </div>
+    </div>
+    <script src="js/metronome.js"></script>
+</body>
+</html>
