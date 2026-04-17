@@ -1,6 +1,6 @@
 # Web Metronome
 
-Um metrônomo de alta precisão desenvolvido com Vanilla JavaScript e a Web Audio API. Este projeto utiliza o relógio de hardware do navegador para garantir um ritmo perfeito.
+Um metrônomo desenvolvido com JavaScript que utiliza Web Audio API. Este projeto utiliza o relógio de hardware do navegador para garantir o ritmo.
 Um projeto feito pensado para músicos e entusiastas.
 
 ## Tecnologias
